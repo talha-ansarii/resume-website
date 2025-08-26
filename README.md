@@ -1,73 +1,73 @@
-# Welcome to your Lovable project
+# TALHA ANSARI
+**Full Stack Developer**
 
-## Project info
+📍 Delhi, India | 📞 +91 9891541826 | 📧 talhaansari1606@gmail.com
 
-**URL**: https://lovable.dev/projects/47468eef-3eca-4240-87c9-21cc10ecaa70
+[Portfolio](https://talhaansari.in) | [LinkedIn](https://linkedin.com/in/talhaansari) | [GitHub](https://github.com/talha-ansarii)
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## PROFESSIONAL EXPERIENCE
 
-**Use Lovable**
+### **Tech Lead** | [Distance Connect](https://distanceconnect.in)
+*Oct 2024 - Present*
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/47468eef-3eca-4240-87c9-21cc10ecaa70) and start prompting.
+• Spearheaded development of AI-powered ed-tech platform using T3 Stack (Next.js, TypeScript, tRPC, Prisma)  
+• Scaled platform to 500+ monthly active users with 99.9% uptime on GCP  
+• Integrated Google Calendar API and WebSocket chat, improving session attendance by 40%  
+• Led cross-functional team implementing CI/CD pipelines and automated deployments  
 
-Changes made via Lovable will be committed automatically to this repo.
+### **AI Engineer Intern** | [NeoCfo](https://neocfo.io)
+*May 2024 - July 2024*
 
-**Use your preferred IDE**
+• Built AI agents for bank and GST reconciliation, reducing manual effort by 60%  
+• Engineered real-time dashboard with data visualizations using React + FastAPI  
+• Developed intelligent chatbot using CrewAI, LangGraph, and Langchain for financial queries  
+• Integrated backend services with NestJS for seamless data flow between AI engine and frontend  
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## KEY PROJECTS
 
-Follow these steps:
+### **Spider** | [Demo](https://spider.talhaansari.in) | [Code](https://github.com/talha-ansarii/Spider)
+AI-powered development tool for rapid prototyping and app generation  
+**Tech Stack:** Next.js, AI Integration, TypeScript
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### **Repo Lens** | [Demo](https://repolens.talhaansari.in) | [Code](https://github.com/talha-ansarii/repolens)
+RAG-powered codebase navigation and automated documentation platform  
+**Tech Stack:** Next.js, tRPC, RAG, GenAI
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### **Seven Burgers** | [Demo](https://sevenburgerss.talhaansari.in) | [Code](https://github.com/talha-ansarii/Seven-Burgers)
+Full-stack restaurant management platform with serverless architecture  
+**Tech Stack:** React.js, Cloudflare Workers, PostgreSQL
 
-# Step 3: Install the necessary dependencies.
-npm i
+---
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+## TECHNICAL SKILLS
 
-**Edit a file directly in GitHub**
+**Programming:** JavaScript, TypeScript, Python, HTML, CSS  
+**Frontend:** React.js, Next.js, Redux Toolkit, GSAP  
+**Backend:** Node.js, Express.js, NestJS, Prisma  
+**Database:** MongoDB, MySQL, PostgreSQL  
+**Cloud & Tools:** GCP, Vercel, Git, GitHub  
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## EDUCATION
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+### **Bachelor of Technology - Computer Science**
+*Delhi Technological University* | 2023 - 2027 | **8.0 CGPA**
 
-## What technologies are used for this project?
+### **CBSE Class XII**
+*St. Columba's School* | 2023 | **93.4%**
 
-This project is built with:
+---
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## ACHIEVEMENTS
 
-## How can I deploy this project?
+• Top 3 percentile in JEE Main 2023 (1.4M+ students)  
+• Best Freshers Team - Vihaan007 Hackathon by IEEE DTU  
 
-Simply open [Lovable](https://lovable.dev/projects/47468eef-3eca-4240-87c9-21cc10ecaa70) and click on Share -> Publish.
+---
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+> *This README represents my professional profile as a Full Stack Developer passionate about building scalable, AI-powered solutions.*

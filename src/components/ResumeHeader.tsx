@@ -24,9 +24,9 @@ const ResumeHeader = () => {
       
       {/* Social Links - Minimal */}
       <div className="flex justify-center gap-4 text-sm">
-        <a href="#" className="text-primary hover:underline">Portfolio</a>
-        <a href="#" className="text-primary hover:underline">LinkedIn</a>
-        <a href="#" className="text-primary hover:underline">GitHub</a>
+        <a href="https://talhaansari.in" target="_blank" className="text-primary hover:underline">Portfolio</a>
+        <a href="https://www.linkedin.com/in/talha-ansarii/" target="_blank" className="text-primary hover:underline">LinkedIn</a>
+        <a href="https://github.com/talha-ansarii" target="_blank" className="text-primary hover:underline">GitHub</a>
       </div>
     </header>
   );

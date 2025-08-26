@@ -1,3 +1,5 @@
+import { Folder, ExternalLink, Github } from "lucide-react";
+
 const ProjectsSection = () => {
   const projects = [
     {
@@ -31,28 +33,32 @@ const ProjectsSection = () => {
 
   return (
     <section className="mb-6">
-      <h2 className="section-title">Key Projects</h2>
+      <h2 className="section-title flex items-center gap-2">
+        <Folder className="w-5 h-5 text-primary" />
+        Key Projects
+      </h2>
       <div className="space-y-3">
         {projects.map((project, index) => (
           <div key={index} className="border-l-4 border-l-primary/60 pl-4">
             <div className="flex justify-between items-start mb-1">
               <h3 className="font-bold text-foreground">{project.title}</h3>
-              <div className="flex gap-2 text-xs">
+              <div className="flex gap-3 text-xs">
                 <a 
                   href={project.links.demo} 
-                  className="text-primary hover:underline"
+                  className="text-primary hover:underline flex items-center gap-1"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
+                  <ExternalLink className="w-3 h-3" />
                   Demo
                 </a>
-                <span className="text-muted-foreground">|</span>
                 <a 
                   href={project.links.github} 
-                  className="text-primary hover:underline"
+                  className="text-primary hover:underline flex items-center gap-1"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
+                  <Github className="w-3 h-3" />
                   Code
                 </a>
               </div>

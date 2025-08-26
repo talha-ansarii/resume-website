@@ -1,3 +1,5 @@
+import { Briefcase } from "lucide-react";
+
 const ExperienceSection = () => {
   const experiences = [
     {
@@ -14,7 +16,7 @@ const ExperienceSection = () => {
     },
     {
       position: "AI Engineer Intern", 
-      company: "NeoCfo",
+      company: "NeoCFO",
       website: "https://neocfo.io",
       duration: "May 2024 - July 2024",
       achievements: [
@@ -28,7 +30,10 @@ const ExperienceSection = () => {
 
   return (
     <section className="mb-6">
-      <h2 className="section-title">Professional Experience</h2>
+      <h2 className="section-title flex items-center gap-2">
+        <Briefcase className="w-5 h-5 text-primary" />
+        Professional Experience
+      </h2>
       <div className="space-y-4">
         {experiences.map((exp, index) => (
           <div key={index} className="border-l-4 border-l-primary pl-4 pb-4">
@@ -52,11 +57,11 @@ const ExperienceSection = () => {
               </div>
               <span className="text-sm text-muted-foreground font-medium">{exp.duration}</span>
             </div>
-            <ul className="space-y-1">
+            <ul className="space-y-1.5">
               {exp.achievements.map((achievement, idx) => (
-                <li key={idx} className="text-sm text-foreground leading-relaxed flex items-start">
-                  <span className="text-primary mr-2 mt-1">•</span>
-                  <span>{achievement}</span>
+                <li key={idx} className="text-sm text-foreground leading-relaxed flex items-start gap-2">
+                  <span className="text-primary text-base font-semibold mt-0.5 flex-shrink-0">•</span>
+                  <span className="flex-1">{achievement}</span>
                 </li>
               ))}
             </ul>

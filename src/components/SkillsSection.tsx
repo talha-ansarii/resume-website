@@ -1,3 +1,5 @@
+import { Wrench } from "lucide-react";
+
 const SkillsSection = () => {
   const skills = {
     "Programming": ["JavaScript", "TypeScript", "Python", "HTML", "CSS"],
@@ -9,7 +11,10 @@ const SkillsSection = () => {
 
   return (
     <section className="mb-6">
-      <h2 className="section-title">Technical Skills</h2>
+      <h2 className="section-title flex items-center gap-2">
+        <Wrench className="w-5 h-5 text-primary" />
+        Technical Skills
+      </h2>
       <div className="space-y-3">
         {Object.entries(skills).map(([category, items]) => (
           <div key={category} className="flex flex-wrap items-center gap-2">

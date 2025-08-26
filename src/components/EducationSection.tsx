@@ -1,3 +1,5 @@
+import { GraduationCap } from "lucide-react";
+
 const EducationSection = () => {
   const education = [
     {
@@ -16,7 +18,10 @@ const EducationSection = () => {
 
   return (
     <section className="mb-6">
-      <h2 className="section-title">Education</h2>
+      <h2 className="section-title flex items-center gap-2">
+        <GraduationCap className="w-5 h-5 text-primary" />
+        Education
+      </h2>
       <div className="space-y-3">
         {education.map((edu, index) => (
           <div key={index} className="border-l-4 border-l-primary/40 pl-4">
