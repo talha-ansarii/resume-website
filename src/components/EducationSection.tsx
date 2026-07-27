@@ -3,16 +3,10 @@ import { GraduationCap } from "lucide-react";
 const EducationSection = () => {
   const education = [
     {
-      degree: "Bachelor of Technology - Computer Science",
-      institution: "Delhi Technological University",
+      degree: "B.Tech (Computer Science)",
+      institution: "Delhi Technological University, New Delhi",
       duration: "2023 - 2027",
-      grade: "8.0 CGPA"
-    },
-    {
-      degree: "CBSE Class XII",
-      institution: "St. Columba's School", 
-      duration: "2023",
-      grade: "93.4%"
+      grade: "8.20 CGPA"
     }
   ];
 

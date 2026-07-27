@@ -11,10 +11,10 @@ const Index = () => {
       <div className="min-h-screen bg-gray-50 py-8">
         <div className="resume-container">
           <ResumeHeader />
+          <EducationSection />
           <ExperienceSection />
           <ProjectsSection />
           <SkillsSection />
-          <EducationSection />
           <AchievementsSection />
         </div>
       </div>

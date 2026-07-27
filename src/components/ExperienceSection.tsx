@@ -3,27 +3,29 @@ import { Briefcase } from "lucide-react";
 const ExperienceSection = () => {
   const experiences = [
     {
-      position: "Tech Lead",
-      company: "Distance Connect",
-      website: "https://distanceconnect.in",
-      duration: "Oct 2024 - Present",
+      position: "Forward Deployed Engineer Intern",
+      company: "Intellexia Tech",
+      website: "https://www.transpera.io/en",
+      duration: "Aug 2025 - July 2026",
       achievements: [
-        "Spearheaded development of AI-powered ed-tech platform using T3 Stack (Next.js, TypeScript, tRPC, Prisma)",
-        "Scaled platform to 500+ monthly active users with 99.9% uptime on GCP",
-        "Integrated Google Calendar API and WebSocket chat, improving session attendance by 40%",
-        "Led cross-functional team implementing CI/CD pipelines and automated deployments"
+        "Developed customer-facing AI features across 15+ product modules including document translation, OCR, extraction, and workflow automation using Next.js, TypeScript, and Python on a production SaaS platform.",
+        "Built a multi-tenant workflow orchestration system with org/project-level isolation and RBAC, enabling teams to design, run, and manage AI pipelines within isolated workspaces.",
+        "Integrated 140+ API routes with 8+ async Python microservices through an event-driven architecture using Cloud Tasks and webhook callbacks to handle long-running document, audio, and video jobs.",
+        "Provisioned GCP infrastructure as code using Terraform across 10+ services, establishing reproducible dev and prod environments for deployment.",
+        "Configured CI/CD pipelines with GitHub Actions and Workload Identity Federation to auto-deploy pre-release merges to the dev environment, enabling continuous validation before production rollout.",
+        "Managed production release promotion from pre-release (UAT) to prod, using protected branches, PR reviews, and automated deployments to ship stable builds to live GCP environments."
       ]
     },
     {
-      position: "AI Engineer Intern", 
+      position: "AI Engineer Intern",
       company: "NeoCFO",
       website: "https://neocfo.io",
-      duration: "May 2024 - July 2024",
+      duration: "May 2025 - July 2025",
       achievements: [
-        "Built AI agents for bank and GST reconciliation, reducing manual effort by 60%",
-        "Engineered real-time dashboard with data visualizations using React + FastAPI",
-        "Developed intelligent chatbot using CrewAI, LangGraph, and Langchain for financial queries",
-        "Integrated backend services with NestJS for seamless data flow between AI engine and frontend"
+        "Engineered AI agents to automate bank and GST reconciliation, reducing manual efforts.",
+        "Built real-time dashboard with data visualizations from accounting platforms (Zoho Books, Tally), using React + FastAPI.",
+        "Created a financial analytics chatbot using LangGraph and LangChain that streamlined data retrieval and delivered interactive visual insights.",
+        "Integrated backend services with NestJS to enable seamless data exchange between the AI backend and Next.js frontend, improving system efficiency."
       ]
     }
   ];
@@ -32,7 +34,7 @@ const ExperienceSection = () => {
     <section className="mb-6">
       <h2 className="section-title flex items-center gap-2">
         <Briefcase className="w-5 h-5 text-primary" />
-        Professional Experience
+        Experience
       </h2>
       <div className="space-y-4">
         {experiences.map((exp, index) => (
